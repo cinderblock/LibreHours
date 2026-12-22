@@ -2,7 +2,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import { defineConfig, devices } from "@playwright/test";
-import webpush from "web-push";
+import * as webpush from "web-push";
 
 /**
  * End-to-end tests against the real production build, driven through
