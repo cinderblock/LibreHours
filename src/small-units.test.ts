@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test } from "bun:test";
 import { randomBytes } from "node:crypto";
 
-import webpush from "web-push";
+import * as webpush from "web-push";
 
 import { ensureBootstrapLink } from "./bootstrap.ts";
 import { publicOrigin, vapidKeys } from "./config.server.ts";
